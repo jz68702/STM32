@@ -42,5 +42,5 @@ On-board green LED `LD2` (`PA5`) toggling at **1.0 Hz** (500 ms ON / 500 ms OFF)
 
 <img src="./blinky.gif" width="280" />
 
-### Demo Video
-
+### Demo Video Link
+https://youtube.com/shorts/ND-gyltcGjM?feature=share
