@@ -6,7 +6,7 @@ Register-level CMSIS implementation on the **STM32F446RE Nucleo-64** (no HAL).
 | Name | Matric No. | GitHub |
 | :--- | :--- | :--- |
 | Wong Jian Zong | A25KE0422 | @jz68702 |
-| Nathanael Chong Wei En | A26KE0282 | @username2 |
+| Nathanael Chong Wei En | A26KE0282 | @nat5ch |
 | Eric Yeoh Hong Jie | A25KE0074 | @username3 |
 | Sik Zhi Xiang | A25KE0114 | @zxsik612-cmyk |
 
