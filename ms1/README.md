@@ -7,7 +7,7 @@ Register-level CMSIS implementation on the **STM32F446RE Nucleo-64** toggling th
 - YouTube: https://youtu.be/tH8-Xn9vv4A
 
 ## Live Hardware Demo
-<img src="../blinky.gif" width="280" />
+<img src="./blinky.gif" width="280" />
 
 ## Register Verification (SFR View)
 | `RCC->AHB1ENR` (`GPIOAEN = 1`) | `GPIOA->MODER` (`MODER5 = 01`) |
