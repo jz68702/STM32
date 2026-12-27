@@ -5,7 +5,6 @@ Register-level CMSIS implementation on the **STM32F446RE Nucleo-64** toggling th
 ## Demo Video
 - YouTube: https://youtube.com/shorts/ND-gyltcGjM?feature=share
 - YouTube: https://youtu.be/tH8-Xn9vv4A
-- YouTube: https://youtu.be/DqfuJ4NreyQ
 
 ## Live Hardware Demo
 <img src="../blinky.gif" width="280" />
