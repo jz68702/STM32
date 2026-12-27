@@ -23,7 +23,9 @@ Bare-metal CMSIS implementation on the **STM32F446RE Nucleo-64** reading the on-
 | `USART2->CR1` | `0x4000440C` | `0x200C` | `UE` (bit 13), `TE` (bit 3), and `RE` (bit 2) enabled |
 | `USART2->SR` | `0x40004400` | `0x00C0` | `TXE` (bit 7) and `TC` (bit 6) set, ready to transmit |
 
-*(Optional: drag and drop your two SFR screenshots and a PuTTY screenshot here when editing on GitHub.)*
+| `GPIOA->AFRL` (`AF7` on `PA2`/`PA3`) | `USART2->BRR` (`0x0683` @ 9600 baud) |
+| :---: | :---: |
+| <img width="332" height="410" alt="Screenshot 2026-12-27 210731" src="https://github.com/user-attachments/assets/2070f8e3-a663-4ff4-9c17-8044a5cebd38" /> | <img width="335" height="419" alt="Screenshot 2026-12-27 210828" src="https://github.com/user-attachments/assets/66905ce9-47d6-481b-81cb-b118007783bf" /> |
 
 ## Baud Rate Calculation
 Assuming default **16 MHz HSI** (`fPCLK1 = 16 MHz`, `OVER8 = 0`):
