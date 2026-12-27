@@ -5,6 +5,9 @@ Bare-metal CMSIS implementation on the **STM32F446RE Nucleo-64** reading the on-
 ## Demo Video
 - YouTube: [Milestone 2 Team Demo](PASTE_MS2_YOUTUBE_LINK_HERE)
 
+## Live Hardware Demo
+<img src="./ms2_demo.gif" width="480" />
+
 ## Pin Mapping
 | Peripheral | Pin | Mode / AF | Function |
 | :--- | :--- | :--- | :--- |
