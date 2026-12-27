@@ -20,8 +20,8 @@ Register-level CMSIS implementation on the **STM32F446RE Nucleo-64** (no HAL, no
 | LED Bar Graph | `PB0`–`PB3` | 4-LED moisture level display (MS4–MS5) |
 
 ## Milestones
-- [x] [**Milestone 1:** Bare-Metal Blinky (`PA5`)](./ms1/) — [Demo Video](https://youtube.com/shorts/ND-gyltcGjM?feature=share)
-- [x] [**Milestone 2:** Digital Input (`PC13`) & `USART2` Telemetry](./ms2/) — [Demo Video](PASTE_MS2_YOUTUBE_LINK_HERE)
+- [x] [**Milestone 1:** Bare-Metal Blinky (`PA5`)](./ms1/) 
+- [x] [**Milestone 2:** Digital Input (`PC13`) & `USART2` Telemetry](./ms2/) 
 - [ ] **Milestone 3:** Polled 12-bit `ADC1` & Millivolt Scaling
 - [ ] **Milestone 4:** `SysTick`, `EXTI13`, `USART2` RX IRQ & LED Bar Graph
 - [ ] **Milestone 5:** Full System Integration & Pump Hysteresis Control
