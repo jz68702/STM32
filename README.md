@@ -31,7 +31,6 @@ Register-level CMSIS implementation on the **STM32F446RE Nucleo-64** (no HAL, no
 stm32/
 ├── ms1/          # Milestone 1: Bare-Metal Blinky (PA5)
 ├── ms2/          # Milestone 2: Digital Input (PC13) & USART2 Telemetry
-├── blinky.gif    # Live hardware demo GIF for MS1
 ├── .gitignore    # Excludes Debug/ and Release/ build artifacts
 └── README.md
 ```
